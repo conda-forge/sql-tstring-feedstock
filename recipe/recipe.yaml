@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sql-tstring
-  version: 0.3.0
+  version: "0.4.0"
   python_min: 3.12
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sql_tstring-${{ version }}.tar.gz
-  sha256: 831c89d12b95eebab9c2937ef375c531b54d2d3b2e13dd6666d23e785b232a35
+  sha256: ae046930e134692ac222e817e1cef77dd1d6aad4c2a10b47a45bff1b9043afa5
 
 build:
   number: 0
